@@ -1,0 +1,87 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color-scheme: light dark;
+  background-color: #F3F4F6; /* Жарық фонда сұрғылт түс */
+  color: #333; /* Қараңғы мәтін түсі */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 600;
+  color: #FF6F61; /* Қызғылт сары сілтеме түсі */
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+}
+
+a:hover {
+  color: #FF3B30; /* Hover кезінде қызғылт түс */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #F3F4F6;
+}
+
+h1 {
+  font-size: 3em;
+  color: #333; /* Жарқын контрастты түстер */
+  line-height: 1.2;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+button {
+  border-radius: 10px;
+  border: 2px solid #FF6F61; /* Батырманың шекарасы қызғылт */
+  padding: 0.8em 1.5em;
+  font-size: 1.1em;
+  font-weight: 600;
+  background-color: #FF6F61; /* Батырманың фоны қызғылт */
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+  font-family: inherit;
+  outline: none;
+}
+
+button:hover {
+  background-color: #FF3B30; /* Батырма үстінде қызғылт түс */
+  border-color: #FF3B30;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px solid #FF6F61; /* Батырма focus болғанда қызғылт шекара */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    background-color: #121212; /* Қараңғы фон */
+    color: #F3F4F6; /* Ақшыл мәтін түсі */
+  }
+
+  a:hover {
+    color: #FF3B30; /* Dark mode-да сілтеме түсі қызғылт */
+  }
+
+  button {
+    background-color: #333;
+    color: #FF6F61;
+  }
+
+  button:hover {
+    background-color: #FF6F61;
+    color: white;
+  }
+}
